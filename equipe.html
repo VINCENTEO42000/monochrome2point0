@@ -1,0 +1,68 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monochrome_Vincent2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- le body contien le corps hearder main et footer -->
+<!-- on va également rajouter la police qu'on désire, ici RUBIK -->
+
+<body class="rubik">
+
+    <!-- la tête : on va appliquer le container et le flex pour pouvoir manipuler les petites boiboite avec le header le parent et nos deux en enfant div et nav auxquelles on va appliquer une dimension -->
+
+    <header class="flex space-around align-center">
+        <!-- avec un petit coup de space around pour mettre des espaces égales entre nos deux bébés et align center pour les centrer sur une ligne horizontale -->
+        <!-- notre prémier bébé -->
+        <div class="w-33">
+            <a href="index.html">
+                <img src="asset/logo-black.png" alt="logo">
+            </a>
+        </div>
+
+        <!-- notre deuxième bébé -->
+        <nav class="w-50">
+            <!-- notre petit bébé nav a aussi des enfants -->
+            <ul class="flex space-around ">
+                <li><a href="agence.html" class="w-20">L'agence</a></li>
+                <li><a href="projets.html" class="w-20">Les projets</a></li>
+                <li><a href="equipe.html" class="w-20">L'équipe</a></li>
+                <li><a href="communaute.html" class="w-20">La communauté</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nico le robot, n'oublies pas ton MAIN!!! -->
+    <main>
+        <!-- une class section hero pour le background image et encore une section MAIS avec 1 gamin -->
+        <section class="section-hero">
+            <div class="flex container-1000">
+                <div class="w-60 margin-top-100">
+                    <h1 class="txt-white margin-bottom-25">L'équipe </h1>
+
+                    <p class="txt-white"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam obcaecati
+                        fuga laborum dignissimos quibusdam asperiores modi magnam, totam exercitationem dolorum earum
+                        veniam hic voluptatibus id aut suscipit deleniti, vitae odit.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    <!-- footer -->
+    <footer>
+
+        <a href="index.html" class=" flex margin-bottom-25 justify-center margin-top-25">
+            <img src="asset/logo-white.png" class="w-50" alt="logo blanc">
+        </a>
+
+        <p class="txt-white margin-bottom-25">Monochrome Studio</p>
+        <a href="mailto:contact@monochrome.com" class="txt-white margin-bottom-25">contact@monochrome.com</a>
+
+    </footer>
+
+</body>
+
+</html>

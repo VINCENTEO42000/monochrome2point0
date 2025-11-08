@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+<!-- head : moteur de la page/ élément caché -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monochrome_Vincent2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- le body contien le corps hearder main et footer -->
+<!-- on va également rajouter la police qu'on désire, ici RUBIK -->
+
+<body class="rubik">
+
+    <!-- la tête : on va appliquer le container et le flex pour pouvoir manipuler les petites boiboite avec le header le parent et nos deux en enfant div et nav auxquelles on va appliquer une dimension -->
+
+    <header class="flex space-around align-center">
+        <!-- avec un petit coup de space around pour mettre des espaces égales entre nos deux bébés et align center pour les centrer sur une ligne horizontale -->
+        <!-- notre prémier bébé -->
+        <div class="w-33">
+            <a href="index.html">
+                <img src="asset/logo-black.png" alt="logo">
+            </a>
+        </div>
+
+        <!-- notre deuxième bébé -->
+        <nav class="w-50">
+            <!-- notre petit bébé nav a aussi des enfants -->
+            <ul class="flex space-around ">
+                <li><a href="agence.html" class="w-20">L'agence</a></li>
+                <li><a href="projets.html" class="w-20">Les projets</a></li>
+                <li><a href="equipe.html" class="w-20">L'équipe</a></li>
+                <li><a href="communaute.html" class="w-20">La communauté</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nico le robot, n'oublies pas ton MAIN!!! -->
+    <main>
+        <!-- une class section hero pour le background image et encore une section MAIS avec 1 gamin -->
+        <section class="section-hero">
+            <div class="flex container-1000">
+                <div class="w-60 margin-top-100">
+                    <h1 class="txt-white margin-bottom-25">Créateurs d'espaces minimalistes et intemporels </h1>
+
+                    <p class="txt-white">Créateurs d'espaces minimalistes et fonctionnels, notre équipe fusionne
+                        une esthétique épurée avec une attention minutieuse aux détails.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION OFFRE DE SERVICE -->
+        <section class="container-1000">
+
+            <!-- div de titre -->
+            <div class="margin-bottom-25 margin-top-25">
+                <h3 class="size-60">Less is more</h3>
+                <p>L’approche minimaliste nous permet de construire des espaces qui vous
+                    <br>
+                    offrent une expérience intense tout en simplicité.
+                </p>
+            </div>
+            <!-- div offre de services -->
+
+            <div class="flex space-between margin-bottom-25 margin-top-25">
+                <!-- design interieur et mobilier -->
+                <div class="w-25">
+                    <h2 class="margin-bottom-10">Design d’intérieur & mobilier</h2>
+                    <p class="margin-bottom-25">Notre service de design
+                        d'intérieur transcende les limites
+                        de l'esthétique conventionnelle
+                        pour créer des espaces qui
+                        reflètent votre style de vie et vos besoins. </p>
+                    <a href="" class="btn btn-primary">En savoir plus</a>
+                </div>
+
+                <!-- Conception & conseil en architecture -->
+                <div class="w-28">
+                    <h2 class="margin-bottom-10">Conception & conseil en architecture</h2>
+                    <p class="margin-bottom-25">L'architecture est l'art de donner
+                        vie aux espaces. Notre équipe
+                        d'architectes talentueux allie
+                        créativité et expertise technique
+                        pour concevoir des structures
+                        minimaliste et fonctionnel.</p>
+                    <a href="" class="btn btn-primary">En savoir plus</a>
+                </div>
+
+                <!-- Aménagement paysager -->
+                <div class="w-28">
+                    <h2 class="margin-bottom-10">Aménagement paysager</h2>
+                    <p class="margin-bottom-25">L'aménagement paysager est
+                        bien plus qu'une simple
+                        décoration extérieure ; c'est la
+                        création d'un environnement
+                        harmonieux entre l'homme et la <br>
+                        nature. </p>
+                    <a href="" class="btn btn-primary">En savoir plus</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION CLIENT -->
+        <section class="section-hero-client ">
+            <div class="container-1000 margin-top-100 margin-bottom-100">
+                <h3 class="txt-white size-40 margin-top-100 margin-bottom-100">Ils nous ont fait confiance</h3>
+                <div class="flex space-between">
+                    <!-- alt sert à l'audiodescription reférencement et si l'image ne se charge pas -->
+                    <img src="asset/maison-du-monde.png" class="w-15" alt="logo maison du monde">
+                    <img src="asset/ibm.png" class="w-15" alt="logo IBM">
+                    <img src="asset/netflix.png" class="w-15" alt="logo NETFLIX">
+                    <img src="asset/sony.png" class="w-15" alt="logo SONY">
+                </div>
+                <div class=" flex margin-bottom-15 margin-top-50 justify-center">
+                    <a href="" class=" w-22 btn-tri ">Découvrir plus</a>
+                </div>
+        </section>
+
+        <!-- SECTION NOS PROJETS-->
+        <section class="container-1000">
+
+            <h3 class="margin-top-25 size-40">Nos projets</h3>
+
+            <p class="margin-top-25 margin-bottom-25">Décrouvrez nos projets et projetez vous dans notre future
+                collaboration!</p>
+
+            <div class="flex space-between margin-bottom-25">
+                <!-- projet 1 :Lumière Épurée -->
+                <div class="w-48">
+                    <a href="lumiere-epuree.html" ><img src="asset/img-galerie-1.png" class="margin-bottom-10"alt="Lumière Épurée"></a>
+                    <h4 class="margin-bottom-10 class=margin-bottom-25">Lumière Épurée</h4>
+                    <p class=margin-bottom-50>Résidence contemporaine baignée de lumière <br>
+                        naturelle, caractérisée par des lignes épurées et des <br>
+                        espaces ouverts</p>
+                </div>
+                <!-- projet 2 : Reflet Urbain -->
+                <div class="w-48">
+                    <img src="asset/img-galerie-2.png" class="margin-bottom-10" alt="Reflet Urbain">
+                    <h4 class="margin-bottom-10 class=margin-bottom-25">Reflet Urbain</h4>
+                    <p class=margin-bottom-50>Complexe architectural novateur qui intègre des <br>
+                        éléments de verre et de métal pour créer une <br>
+                        juxtaposition saisissante</p>
+                </div>
+                <!-- projet 3 : Oasis Urbaine -->
+                <div class="w-48">
+                    <img src="asset/img-galerie-3.png" class="margin-bottom-10" alt="Oasis Urbaine">
+                    <h4 class="margin-bottom-10 class=margin-bottom-25">Oasis Urbaine</h4>
+                    <p class=margin-bottom-50>Un développement résidentiel axé sur la durabilité,<br>
+                        offrant des espaces verts luxuriants et des jardins<br>
+                        communautaires.</p>
+                </div>
+                <!-- projet 4 :Résurgence Naturelle -->
+                <div class="w-48">
+                    <img src="asset/img-galerie-4.png" class="margin-bottom-10" alt="Résurgence Naturelle">
+                    <h4 class="margin-bottom-10">Résurgence Naturelle</h4>
+                    <p class="margin-bottom-50">Rénovation écologique d'un bâtiment historique, <br>
+                        intégrant des technologies de pointe en matière <br>
+                        d'énergie renouvelable</p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    <!-- footer -->
+    <footer>
+        
+        <a href="index.html" class=" flex margin-bottom-25 justify-center margin-top-25">
+            <img src="asset/logo-white.png" class="w-50" alt="logo blanc">
+        </a>
+       
+        <p class="txt-white margin-bottom-25">Monochrome Studio</p>
+        <a href="mailto:contact@monochrome.com" class="txt-white margin-bottom-25">contact@monochrome.com</a>
+        
+    </footer>
+
+</body>
+
+</html>
